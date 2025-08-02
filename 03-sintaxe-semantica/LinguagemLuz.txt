@@ -1,0 +1,81 @@
+Linguagem Fictícia "Luz"
+
+Projetada para controle de casas inteligentes.
+
+1. Elementos Léxicos (Tokens)
+
+Unidades mínimas reconhecíveis na linguagem.
+
+- Palavras-Chave: ler, ligar, desligar, se, então, fimse, ou, e
+- Operadores: ==, >, <, !
+- Símbolos: (, ), {, }, :, ,
+- Identificadores: Começar com letra, seguido por letras, números ou _.
+- Literais Numéricos: Inteiros ou Ponto Flutuante.
+- Literais Booleanos: verdadeiro, falso
+
+2. Estrutura Sintática (Gramática)
+A estrutura sintática define como os tokens podem ser combinados para formar frases válidas na linguagem. Usaremos uma notação BNF simplificada.
+
+- Programa:
+	<Programa>::= <Instrução>
+estrutura de um programa.
+
+- Instrução:
+	<Instrução> ::= <Comando>:
+			<Condicional>
+Uma instrução pode ser um comando ou estrutura condicional.
+
+- Comando:
+	<Comando> ::= ler <Identificador>;
+            | ligar <Identificador>;
+            | desligar <Identificador>;
+
+- Condicional:
+	<Condicional> ::= se <ExpressaoBooleana> entao { <Instrucao>+ } fimse
+
+- Expressão de Comparação:
+	<ExpressaoComparacao> ::= <Identificador> == <LiteralNumerico>
+                        | <Identificador> > <LiteralNumerico>
+                        | <Identificador> < <LiteralNumerico>
+                        | <Identificador> == <LiteralBooleano>
+3. Semântica (Significado)
+A semântica define o significado das construções da linguagem.
+
+- ler <Identificador>: Lê um valor de um sensor ou dispositivo e armazena-o na variável representada por <Identificador>.
+- ligar <Identificador>: Ativa o dispositivo ou componente representado por <Identificador>.
+- desligar <Identificador>: Desativa o dispositivo ou componente representado por <Identificador>.
+- se <ExpressaoBooleana> entao { ... } fimse: Se a <ExpressaoBooleana> for avaliada como verdadeiro, todas as instruções dentro das chaves {} são executadas. Caso contrário, elas são ignoradas.
+- Operadores lógicos (e, ou, !) funcionam como na lógica booleana padrão.
+- Operadores de comparação (==, >, <) avaliam para verdadeiro ou falso com base nos valores comparados.
+
+4- Exemplo de Análise Léxica
+
+Código de Exemplo:
+
+ler horario;
+se horario < 18 entao {
+    ligar luz;
+    desligar ar_condicionado;
+} fimse
+
+Análise Léxica (Tokenização):
+
+O analisador léxico percorreria o código caractere por caractere e agruparia-os em tokens, resultando na seguinte sequência:
+
+- ler = PALAVRA_CHAVE (ler)
+- temperatura_ambiente = IDENTIFICADOR (temperatura_ambiente)
+- ; = SIMBOLO (ponto_e_virgula)
+- se = PALAVRA_CHAVE (se)
+- temperatura_ambiente = IDENTIFICADOR (temperatura_ambiente)
+- > = OPERADOR (maior_que)
+- 30.5 = LITERAL_NUMERICO (30.5)
+- entao = PALAVRA_CHAVE (entao)
+- { = SIMBOLO (chave_abre)
+- ligar = PALAVRA_CHAVE (ligar)
+- Luz = IDENTIFICADOR (luz)
+- ; = SIMBOLO (ponto_e_virgula)
+- desligar = PALAVRA_CHAVE (desligar)
+- ar_condicionado = IDENTIFICADOR (ar_condicionado)
+- ; = SIMBOLO (ponto_e_virgula)
+- } = SIMBOLO (chave_fecha)
+- fimse = PALAVRA_CHAVE (fimse)
