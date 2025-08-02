@@ -1,0 +1,31 @@
+Apresentação Crítica: Rust
+
+Introdução
+Rust é uma linguagem de programação moderna, lançada oficialmente em 2015 pela Mozilla, projetada para oferecer alta performance, segurança e confiabilidade. Ela tem ganhado muita atenção no mundo do desenvolvimento, principalmente para sistemas de baixo nível, concorrência e aplicações que demandam eficiência.
+
+Características Principais
+- Segurança de memória sem garbage collector: Rust garante segurança por meio de um sistema de propriedade e empréstimo (ownership and borrowing), eliminando muitos erros comuns em C/C++ como use-after-free e data races.
+- Alto desempenho: Compila para código nativo muito eficiente, adequado para sistemas embarcados, desenvolvimento de sistemas operacionais, e jogos.
+- Concorrência segura: Facilita programação concorrente sem risco de condições de corrida, graças ao seu sistema de tipos.
+- Ferramentas robustas: Cargo (gerenciador de pacotes), documentação integrada, testes e integração contínua são padrão.
+
+Pontos Positivos
+- Segurança sem sacrificar desempenho: Diferente de linguagens gerenciadas (Java, C#), Rust tem desempenho comparável ao C++ com segurança automática.
+- Comunidade ativa: Crescente e dedicada, com muitos pacotes (crates) e documentação bem feita.
+- Ferramentas modernas: Excelente suporte de IDE, gerenciamento de dependências e build com Cargo.
+
+Desafios e Limitações
+- Curva de aprendizado íngreme: Conceitos como ownership, borrowing e lifetimes podem ser difíceis para iniciantes.
+- Compilação lenta: Comparado a outras linguagens, o processo de compilação pode ser mais demorado.
+- Ecosistema ainda em crescimento: Embora já robusto, ainda não é tão vasto quanto linguagens mais antigas.
+
+Aplicações Típicas
+- Desenvolvimento de sistemas operacionais (ex: partes do kernel Linux já começam a usar Rust).
+- Software embarcado.
+- Ferramentas de linha de comando.
+- Desenvolvimento web (via frameworks como Rocket e Actix).
+- Jogos e motores gráficos.
+
+Conclusão
+Rust é uma linguagem promissora que oferece uma combinação rara: alta performance e segurança garantida pelo compilador. Ideal para projetos que demandam controle fino de recursos e confiabilidade extrema. Entretanto, seu uso exige investimento em aprendizado e adaptação da equipe.
+Para empresas e desenvolvedores que buscam alternativas modernas ao C/C++ com menos bugs críticos, Rust vem se consolidando como uma escolha estratégica para o futuro.

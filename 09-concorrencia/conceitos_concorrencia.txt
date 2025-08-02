@@ -1,0 +1,33 @@
+🔸 Processos
+Um processo é um programa em execução, com seu próprio espaço de memória, variáveis, e recursos. Cada processo é independente e isolado dos outros — se um processo trava, os outros continuam funcionando normalmente.
+
+Exemplo Quando você abre o navegador e um editor de texto, cada um é um processo separado.
+
+Vantagens
+
+Maior isolamento e segurança.
+
+Um processo não interfere diretamente no outro.
+
+Desvantagens
+
+Comunicação entre processos é mais complexa (pipes, sockets, arquivos).
+
+Criação e gerenciamento são mais pesados.
+
+🔹 Threads
+Uma thread é uma linha de execução dentro de um processo. Várias threads podem rodar ao mesmo tempo no mesmo programa, compartilhando a mesma memória e recursos.
+
+Exemplo Dentro do navegador (processo), cada aba pode ser uma thread.
+
+Vantagens
+
+Leves e rápidas.
+
+Comunicação fácil entre threads, já que compartilham memória.
+
+Desvantagens
+
+Menor isolamento — se uma thread falha, pode afetar o processo inteiro.
+
+Pode causar problemas como condições de corrida (quando duas threads tentam acessar ou modificar a mesma variável ao mesmo tempo).
